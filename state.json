@@ -1,0 +1,111 @@
+{
+  "renderedAt": "2026-12-05T17:53:47.273Z",
+  "local": {
+    "y": 2026,
+    "m": 12,
+    "d": 5,
+    "hh": 17,
+    "mm": 53,
+    "iso": "2026-12-05",
+    "time": "17:53",
+    "label": "SAT 5 DEC"
+  },
+  "phase": "blue",
+  "season": "autumn",
+  "event": "winterfest",
+  "sun": {
+    "alt": -7.621430220011043,
+    "az": 247.35507253032733
+  },
+  "moon": {
+    "alt": -34.62536136032416,
+    "az": 273.5747190285987,
+    "name": "WANING CRESCENT",
+    "illum": 0.14710925744548736
+  },
+  "weather": {
+    "code": 0,
+    "temp": 13.3,
+    "cloud": 0,
+    "wind": 5.3,
+    "windDir": 28,
+    "precip": 0,
+    "isDay": false,
+    "time": "2026-12-05T17:45",
+    "kind": "clear",
+    "level": 0,
+    "label": "CLEAR",
+    "missing": false
+  },
+  "wind": {
+    "dir": 1,
+    "speed": 5.3,
+    "cls": 0
+  },
+  "mood": "ok",
+  "beacon": 3,
+  "dialog": [
+    "A CLEAR NIGHT OVER LISBON, 13°C. I KEEP WATCH.",
+    "2 NEW RUNES CARVED TODAY. THE BEACON BURNS BRIGHT.",
+    "604 TRAVELLERS HAVE FOUND THE ISLE. WELCOME, FRIEND!"
+  ],
+  "views": {
+    "count": 604
+  },
+  "stats": {
+    "current": 5,
+    "longest": 5,
+    "sinceLast": 0,
+    "last7": 16,
+    "todayCount": 2,
+    "yearTotal": 129,
+    "repoCount": 20,
+    "stars": 1,
+    "followers": 8,
+    "since": 2023,
+    "years": 3,
+    "languages": [
+      {
+        "name": "Python",
+        "color": "#3572A5",
+        "share": 0.2529718667880178
+      },
+      {
+        "name": "C",
+        "color": "#555555",
+        "share": 0.17647058823529416
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "share": 0.1721359217837832
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
+        "share": 0.08824360810298605
+      },
+      {
+        "name": "PHP",
+        "color": "#4F5D95",
+        "share": 0.0790009651189285
+      },
+      {
+        "name": "Java",
+        "color": "#b07219",
+        "share": 0.05882352941176472
+      }
+    ],
+    "quests": [
+      "AlexPaisDev.github.io",
+      "ipixel",
+      "clawd-storm-guard",
+      "CustomHomePage"
+    ],
+    "xp": 306,
+    "level": 6,
+    "xpInto": 6,
+    "xpNeed": 120,
+    "views": 604
+  }
+}
