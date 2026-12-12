@@ -1,0 +1,111 @@
+{
+  "renderedAt": "2026-12-12T05:44:28.066Z",
+  "local": {
+    "y": 2026,
+    "m": 12,
+    "d": 12,
+    "hh": 5,
+    "mm": 44,
+    "iso": "2026-12-12",
+    "time": "05:44",
+    "label": "SAT 12 DEC"
+  },
+  "phase": "night",
+  "season": "autumn",
+  "event": "winterfest",
+  "sun": {
+    "alt": -22.794312184671398,
+    "az": 101.96185741175026
+  },
+  "moon": {
+    "alt": -52.93161510750753,
+    "az": 77.46440080242303,
+    "name": "WAXING CRESCENT",
+    "illum": 0.08574335097380165
+  },
+  "weather": {
+    "code": 0,
+    "temp": 6.5,
+    "cloud": 0,
+    "wind": 4.6,
+    "windDir": 18,
+    "precip": 0,
+    "isDay": false,
+    "time": "2026-12-12T05:30",
+    "kind": "clear",
+    "level": 0,
+    "label": "CLEAR",
+    "missing": false
+  },
+  "wind": {
+    "dir": 1,
+    "speed": 4.6,
+    "cls": 0
+  },
+  "mood": "ok",
+  "beacon": 3,
+  "dialog": [
+    "ALL QUIET ON THE WALLS. THE STARS KEEP COUNT.",
+    "LATEST QUEST: ALEXPAISDEV.GITHUB.IO. THE BEACON STILL BURNS.",
+    "610 TRAVELLERS HAVE FOUND THE ISLE. WELCOME, FRIEND!"
+  ],
+  "views": {
+    "count": 610
+  },
+  "stats": {
+    "current": 0,
+    "longest": 7,
+    "sinceLast": 2,
+    "last7": 16,
+    "todayCount": 0,
+    "yearTotal": 149,
+    "repoCount": 22,
+    "stars": 1,
+    "followers": 8,
+    "since": 2023,
+    "years": 3,
+    "languages": [
+      {
+        "name": "Python",
+        "color": "#3572A5",
+        "share": 0.2771346485067429
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "share": 0.21386185466506866
+      },
+      {
+        "name": "C",
+        "color": "#555555",
+        "share": 0.15789473684210525
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
+        "share": 0.07358106227405047
+      },
+      {
+        "name": "PHP",
+        "color": "#4F5D95",
+        "share": 0.07068507405377812
+      },
+      {
+        "name": "Java",
+        "color": "#b07219",
+        "share": 0.05263157894736842
+      }
+    ],
+    "quests": [
+      "AlexPaisDev.github.io",
+      "roblox-studio-watchdog",
+      "roblox-ugc-launch-kit",
+      "ipixel"
+    ],
+    "xp": 326,
+    "level": 6,
+    "xpInto": 26,
+    "xpNeed": 120,
+    "views": 610
+  }
+}
