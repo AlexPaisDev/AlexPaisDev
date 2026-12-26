@@ -1,0 +1,111 @@
+{
+  "renderedAt": "2026-12-26T19:38:47.245Z",
+  "local": {
+    "y": 2026,
+    "m": 12,
+    "d": 26,
+    "hh": 19,
+    "mm": 38,
+    "iso": "2026-12-26",
+    "time": "19:38",
+    "label": "SAT 26 DEC"
+  },
+  "phase": "night",
+  "season": "winter",
+  "event": "winterfest",
+  "sun": {
+    "alt": -25.949113594835296,
+    "az": 259.91947064314775
+  },
+  "moon": {
+    "alt": -6.286996309243928,
+    "az": 60.32080335703654,
+    "name": "WANING GIBBOUS",
+    "illum": 0.9250045079713984
+  },
+  "weather": {
+    "code": 0,
+    "temp": 12.4,
+    "cloud": 11,
+    "wind": 6.3,
+    "windDir": 347,
+    "precip": 0,
+    "isDay": false,
+    "time": "2026-12-26T19:30",
+    "kind": "clear",
+    "level": 0,
+    "label": "CLEAR",
+    "missing": false
+  },
+  "wind": {
+    "dir": -1,
+    "speed": 6.3,
+    "cls": 1
+  },
+  "mood": "warn",
+  "beacon": 0,
+  "dialog": [
+    "ALL QUIET ON THE WALLS. THE STARS KEEP COUNT.",
+    "NO NEW RUNES FOR 16 DAYS. THE BEACON HAS GONE COLD.",
+    "WELCOME, TRAVELLER! 610 HAVE VISITED AVALON BEFORE YOU."
+  ],
+  "views": {
+    "count": 610
+  },
+  "stats": {
+    "current": 0,
+    "longest": 7,
+    "sinceLast": 16,
+    "last7": 0,
+    "todayCount": 0,
+    "yearTotal": 149,
+    "repoCount": 22,
+    "stars": 1,
+    "followers": 8,
+    "since": 2023,
+    "years": 3,
+    "languages": [
+      {
+        "name": "Python",
+        "color": "#3572A5",
+        "share": 0.2771346485067429
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "share": 0.21386185466506866
+      },
+      {
+        "name": "C",
+        "color": "#555555",
+        "share": 0.15789473684210525
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
+        "share": 0.07358106227405047
+      },
+      {
+        "name": "PHP",
+        "color": "#4F5D95",
+        "share": 0.07068507405377812
+      },
+      {
+        "name": "Java",
+        "color": "#b07219",
+        "share": 0.05263157894736842
+      }
+    ],
+    "quests": [
+      "AlexPaisDev.github.io",
+      "roblox-studio-watchdog",
+      "roblox-ugc-launch-kit",
+      "ipixel"
+    ],
+    "xp": 326,
+    "level": 6,
+    "xpInto": 26,
+    "xpNeed": 120,
+    "views": 610
+  }
+}
